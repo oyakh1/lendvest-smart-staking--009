@@ -1,0 +1,25 @@
+# Compiler files
+cache/
+out/
+
+# Deployment broadcast logs
+broadcast/
+
+# Node.js
+node_modules/
+
+# Environment
+.env
+
+audit_findings.csv
+security_audit_report.csv
+NOTES.md
+report.md
+.claude
+BUG_BOUNTY_SCOPE.md
+DEPLOYMENT_NOTES.md
+VERIFICATION_RUNBOOK.md
+*.txt
+.cbor-output.txt
+decodeCBOR.js
+.internal-notes/
